@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+iswap.ipynb
+iswap1.ipynb
+iswap2.ipynb
+
+# PDFs (Redundant)
+Project-manuals.pdf
+QM2-projects-problem-statements.pdf
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated Images
+# Ignore all PNGs in root
+/*.png
+# But allow PNGs in images/
+!images/*.png
